@@ -1,0 +1,23 @@
+# Environment variables
+.env
+
+# Python virtual environment
+venv/
+env/
+ENV/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Generated files
+shifts.ics
+*.ics
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
